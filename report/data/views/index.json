@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T01:18:51.768Z",
+  "generatedAt": "2026-11-30T01:19:10.025Z",
   "reports": [
     {
       "oldTs": "20260824",
@@ -65,6 +65,11 @@
       "oldTs": "20261116",
       "newTs": "20261123",
       "href": "data/views/report_20261116_vs_20261123.json"
+    },
+    {
+      "oldTs": "20261123",
+      "newTs": "20261130",
+      "href": "data/views/report_20261123_vs_20261130.json"
     },
     {
       "oldTs": "20260824",
