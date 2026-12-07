@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T01:19:10.025Z",
+  "generatedAt": "2026-12-07T01:24:02.094Z",
   "reports": [
     {
       "oldTs": "20260824",
@@ -72,6 +72,11 @@
       "href": "data/views/report_20261123_vs_20261130.json"
     },
     {
+      "oldTs": "20261130",
+      "newTs": "20261207",
+      "href": "data/views/report_20261130_vs_20261207.json"
+    },
+    {
       "oldTs": "20260824",
       "newTs": "20260907",
       "href": "data/views/report_20260824_vs_20260907.json"
@@ -85,6 +90,11 @@
       "oldTs": "20261005",
       "newTs": "20261102",
       "href": "data/views/report_20261005_vs_20261102.json"
+    },
+    {
+      "oldTs": "20261102",
+      "newTs": "20261207",
+      "href": "data/views/report_20261102_vs_20261207.json"
     }
   ]
 }
