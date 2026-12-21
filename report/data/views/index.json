@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T01:18:19.446Z",
+  "generatedAt": "2026-12-21T01:20:01.740Z",
   "reports": [
     {
       "oldTs": "20260824",
@@ -80,6 +80,11 @@
       "oldTs": "20261207",
       "newTs": "20261214",
       "href": "data/views/report_20261207_vs_20261214.json"
+    },
+    {
+      "oldTs": "20261214",
+      "newTs": "20261221",
+      "href": "data/views/report_20261214_vs_20261221.json"
     },
     {
       "oldTs": "20260824",
