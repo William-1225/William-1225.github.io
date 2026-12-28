@@ -1,19 +1,19 @@
 {
   "data": "data/snapshots.json",
   "geo": "cn.json",
-  "reportHtml": "reports/network_report_1221.html",
+  "reportHtml": "reports/network_report_1228.html",
   "downloads": [
     {
-      "ts": "20261221",
-      "name": "汇总_20261221.xlsx",
-      "href": "downloads/summary/汇总_20261221.xlsx",
+      "ts": "20261228",
+      "name": "汇总_20261228.xlsx",
+      "href": "downloads/summary/汇总_20261228.xlsx",
       "meta": "当期网点汇总数据（所有品牌）"
     },
     {
-      "ts": "20261221",
-      "label": "20261214 → 20261221",
-      "name": "网点变化对比报告_20261214_vs_20261221.xlsx",
-      "href": "downloads/reports/网点变化对比报告_20261214_vs_20261221.xlsx",
+      "ts": "20261228",
+      "label": "20261221 → 20261228",
+      "name": "网点变化对比报告_20261221_vs_20261228.xlsx",
+      "href": "downloads/reports/网点变化对比报告_20261221_vs_20261228.xlsx",
       "meta": "网点变化对比报告（品牌总量、省级对比、新增/减少/变更明细）"
     }
   ],
@@ -124,6 +124,12 @@
       "ts": "20261221",
       "name": "汇总_20261221.xlsx",
       "href": "downloads/summary/汇总_20261221.xlsx",
+      "meta": "当期网点汇总数据（所有品牌）"
+    },
+    {
+      "ts": "20261228",
+      "name": "汇总_20261228.xlsx",
+      "href": "downloads/summary/汇总_20261228.xlsx",
       "meta": "当期网点汇总数据（所有品牌）"
     }
   ],
@@ -245,6 +251,13 @@
       "label": "20261214 → 20261221",
       "name": "网点变化对比报告_20261214_vs_20261221.xlsx",
       "href": "downloads/reports/网点变化对比报告_20261214_vs_20261221.xlsx",
+      "meta": "网点变化对比报告（品牌总量、省级对比、新增/减少/变更明细）"
+    },
+    {
+      "ts": "20261228",
+      "label": "20261221 → 20261228",
+      "name": "网点变化对比报告_20261221_vs_20261228.xlsx",
+      "href": "downloads/reports/网点变化对比报告_20261221_vs_20261228.xlsx",
       "meta": "网点变化对比报告（品牌总量、省级对比、新增/减少/变更明细）"
     }
   ]
